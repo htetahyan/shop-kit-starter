@@ -23,4 +23,11 @@ Implement generics in `src/utils.ts`:
 - `first`, `pluck`, `groupBy`, `updateProduct` (Partial omit id), `countByCategory`
 - `pluck(items, "nope")` and `updateProduct(p, {id})` must be compile errors
 
+### Learning sources (always use these for Week 2)
+- [TypeScript Generics](https://www.typescriptlang.org/docs/handbook/2/generics.html)
+- [Utility Types (Partial, Pick, Omit, Record)](https://www.typescriptlang.org/docs/handbook/utility-types.html)
+- [keyof and indexed access types](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html)
+- [Total TypeScript beginners tutorial](https://github.com/total-typescript/beginners-typescript-tutorial)
+- [Vitest getting started](https://vitest.dev/guide/)
+
 You write the code. I only review.
